@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empress & Earl Tea Co. - Sip Tradition, Savor Elegance.</title>
+
+    <!-- Google Fonts for modern elegance -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
+
+    <style>
+        /* ===== Root Variables ===== */
+        :root {
+            --warm-cream: #F7F3EF;
+            --pale-blush-pink: #EBD9D1;
+            --muted-olive-green: #8C9279;
+            --text-color: #333;
+            --header-font: 'Playfair Display', serif;
+            --body-font: 'Open Sans', sans-serif;
+        }
+
+        /* ===== Base Styling ===== */
+        body {
+            font-family: var(--body-font);
+            margin: 0;
+            padding: 0;
+            background-color: var(--warm-cream);
+            color: var(--text-color);
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--header-font);
+            color: var(--muted-olive-green);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        /* ===== Header ===== */
+        header {
+            background-color: var(--pale-blush-pink);
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 2px solid var(--muted-olive-green);
+        }
+
+        header h1 {
+            font-size: 2.8em;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-style: italic;
+            color: var(--muted-olive-green);
+        }
+
+        /* ===== Navigation ===== */
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            display: block;
+            height: 2px;
+            width: 0%;
+            background: var(--muted-olive-green);
+            transition: width 0.3s;
+            margin: 0 auto;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* ===== Section Styling ===== */
+        section {
+            padding: 70px 0;
+            border-bottom: 1px solid var(--pale-blush-pink);
+        }
+
+        /* ===== Menu Section ===== */
+        #menu .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .menu-item {
+            background: white;
+            border: 1px solid var(--pale-blush-pink);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .menu-item:hover {
+            transform: scale(1.03);
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .menu-item h3 {
+            margin: 15px 0 5px;
+        }
+
+        .menu-item p {
+            padding: 0 15px 20px;
+            font-size: 0.95em;
+        }
+
+        /* ===== Reservations Section ===== */
+        #reservations {
+            background-color: var(--pale-blush-pink);
+            text-align: center;
+        }
+
+        #reservations form {
+            max-width: 500px;
+            margin: 20px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        #reservations input, #reservations button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid var(--pale-blush-pink);
+            border-radius: 4px;
+            font-family: var(--body-font);
+        }
+
+        #reservations button {
+            background-color: var(--muted-olive-green);
+            color: white;
+            font-weight: bold;
+            border: none;
+            transition: background 0.3s;
+        }
+
+        #reservations button:hover {
+            background-color: #6f765f;
+        }
+
+        /* ===== About & Mission ===== */
+        #about, #vision-mission {
+            text-align: center;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            background-color: var(--muted-olive-green);
+            color: var(--warm-cream);
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <h1>Empress & Earl Tea Co.</h1>
+        <p>"Sip Tradition, Savor Elegance."</p>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#reservations">Reservations</a>
+            <a href="#about">About Us</a>
+            <a href="#vision-mission">Vision & Mission</a>
+        </nav>
+    </header>
+
+    <!-- ===== MENU ===== -->
+    <section id="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="English Breakfast Tea">
+                    <h3>English Breakfast</h3>
+                    <p>A robust, full-bodied black tea blend — best enjoyed with milk and sugar.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9" alt="Earl Grey Tea">
+                    <h3>Earl Grey</h3>
+                    <p>A distinctive black tea infused with bergamot oil for a citrusy aroma.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1546177461-87a34e67ca6d" alt="Darjeeling Tea">
+                    <h3>Darjeeling</h3>
+                    <p>The "Champagne of Teas" — floral, delicate, and best served without milk.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1511918984145-48de785d4a3d" alt="Scones">
+                    <h3>Classic Scones</h3>
+                    <p>Warm buttery scones served with clotted cream and fresh jam.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1505253216365-7f4f0d59b9c5" alt="Cakes">
+                    <h3>Cakes & Pastries</h3>
+                    <p>Elegant fruit cakes, macarons, and tarts — freshly baked daily.</p>
+                </div>
+                <div class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1511690656952-34342bb7c2f2" alt="Sandwiches">
+                    <h3>Savory Selections</h3>
+                    <p>Fine finger sandwiches, quiches, and cold cuts — the perfect savory touch.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RESERVATIONS ===== -->
+    <section id="reservations">
+        <div class="container">
+            <h2>Book Your Elegant Experience</h2>
+            <p>Reserve your high tea experience with us today.</p>
+            <form>
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="tel" name="phone" placeholder="Phone Number" required>
+                <input type="number" name="guests" placeholder="Number of Guests" min="1" required>
+                <input type="date" name="date" required>
+                <input type="time" name="time" required>
+                <button type="submit">Confirm Reservation</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+        <div class="container">
+            <h2>About Empress & Earl Tea Co.</h2>
+            <p>Founded by Uthej, Manya, and Rigved, Empress & Earl Tea Co. honors English tea traditions with a touch of Indian elegance — creating a timeless space for refined gatherings, laughter, and luxury.</p>
+        </div>
+    </section>
+
+    <!-- ===== VISION & MISSION ===== -->
+    <section id="vision-mission">
+        <div class="container">
+            <h2>Vision & Mission</h2>
+            <h3>Vision</h3>
+            <p>To be India's leading English high tea destination, blending British traditions with Indian warmth.</p>
+            <h3>Mission</h3>
+            <p>To curate exquisite high tea experiences through fine teas, artisanal pastries, and impeccable service.</p>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>&copy; 2025 Empress & Earl Tea Co. | Sip Tradition, Savor Elegance.</p>
+    </footer>
+</body>
+</html>
